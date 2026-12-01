@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/zeroxfive05/tiny-checkers-4k/reward.svg)](https://make.fun/competitions/tiny-checkers-01-run-20261201)
 
 A checkers engine (8x8 English draughts) in at most 4,096 bytes of Python,
-built for the [tiny-checkers-01-run-20261201](https://make.fun/competitions/tiny-checkers-01-run-20261201)
+built for the [tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 competition on make.fun.
 
 `main.py` is the whole engine: bitboard alpha-beta with a transposition
@@ -22,4 +22,4 @@ Evaluation now adds a back-rank guard bonus (+5 per man on its own back
 rank) and a leaf mobility bonus (+2 per legal move for the side to move).
 Measured on all 7 practice trials with the kit scorer: mean Elo 1114
 (v1: 1032; checkers-lite baseline: 859), 0 time-loss, 0 HTTP errors.
-`main.py` is 4,090 / 4,096 bytes; repo 6,261 / 8,192 bytes.
+`main.py` is 4,090 / 4,096 bytes; repo 6,627 / 8,192 bytes.
